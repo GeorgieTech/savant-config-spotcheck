@@ -1,0 +1,21 @@
+# Real exports and anything generated from them must never be committed.
+*.rpmConfig
+*.rpmConfig/
+*.zip
+output/
+outputs/
+spotcheck-out/
+
+# Local preferences may contain names from real jobs.
+/spotcheck.json
+/spotcheck.toml
+my-words.txt
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/

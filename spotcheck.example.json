@@ -1,0 +1,34 @@
+{
+  "plugins": ["plugins"],
+
+  "checks": {
+    "casing.word": {"enabled": false},
+    "ordering.per_room": {"severity": "P2"},
+    "example.placeholder_text": {"enabled": true},
+    "labels.static_dynamic": {"group": "decision"}
+  },
+
+  "dictionary": ["Skye", "Nico"],
+  "dictionary_file": "my-words.txt",
+
+  "brand_casing": {
+    "apple tv": "Apple TV",
+    "kaleidescape": "Kaleidescape"
+  },
+
+  "ignore": [
+    {"check": "spelling.*", "current": "^Lorem"},
+    {"file": "bos/*", "check": "punctuation.stray"},
+    "^Test Room$"
+  ],
+
+  "rank": {
+    "demote_non_user_facing": true,
+    "min_severity": "P3"
+  },
+
+  "options": {
+    "apostrophe_style": "straight",
+    "static_dynamic_words": ["charging", "battery"]
+  }
+}
